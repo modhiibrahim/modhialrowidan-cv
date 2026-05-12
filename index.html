@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My CV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        
+        <div class="section header">
+            <h1 style="font-size: 35px;">Modhi alrowidan</h1>
+            <p>Computer Information Systems Student at Shaqra University</p>
+            <p>
+                <a href="tel:0532850557" style="color: inherit; text-decoration: none;">0532850557</a> | 
+                <a href="mailto:modhiibrahim2@gmail.com" style="color: inherit; text-decoration: none;">modhiibrahim2@gmail.com</a>
+            </p>
+            <p><a href="https://www.linkedin.com/in/modhi-alrowidan-876b982a2" target="_blank">LinkedIn</a></p>
+        </div>
+
+        <div class="section">
+            <h2>About Me</h2>
+            <p>I am a Computer Information Systems student with a strong interest in Artificial Intelligence and smart systems. I have practical skills in Python programming, SQL databases, and web development, and I have successfully built applications like Attendly and Salon Booking systems to solve real-world problems.</p>
+        </div>
+
+        <div class="section">
+            <h2>Experience</h2>
+            <p>GDGoC Shaqra - Quality Team Member</p>
+            <p>Jan 2026 - Present</p>
+        </div>
+
+        <div class="section">
+            <h2>Projects</h2>
+            <p><b>Attendly:</b> Automated attendance management system focused on efficiency and user-friendly reporting.</p>
+            <p><b>Sarab (سراب):</b> An innovative platform for digital learning; recognized as a top-tier competitor in Education Hackathon.</p>
+            <p><b>Subus:</b> Smart mobility system for real-time university bus tracking and fleet management.</p>
+            <p><b>Sharek (شارك):</b> A web-based sustainability platform for redistributing and recycling school supplies.</p>
+            <p><b>Salon System:</b> A booking management application developed using Python and MySQL.</p>
+        </div>
+
+        <div class="section">
+            <h2>My Skills</h2>
+            <button class="my-btn" onclick="show('tech')">Technical Skills</button>
+            <button class="my-btn" onclick="show('soft')">Soft Skills</button>
+            
+            <div id="tech" style="display:none; margin-top:10px;">
+                <p>Python, SQL, HTML5, CSS3, JavaScript</p>
+            </div>
+            <div id="soft" style="display:none; margin-top:10px;">
+                <p>problem solving, Team Collaboration, Time Management, Technical Leadership.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Languages</h2>
+            <button class="my-btn" onclick="show('langs')">Show Languages</button>
+            <div id="langs" style="display:none; margin-top:10px;">
+                <p>Arabic(Native)</p>
+                <p>English(professional)</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Certifications</h2>
+            <p>• Microsoft Women Elevate Program (AI & Azure Cloud)</p>
+            <p>• IBM AI Fundamentals Certification</p>
+            <p>• Microsoft Azure AI Fundamentals</p>
+            <p>• Oracle SQL & Database Design</p>
+            <p>• Cisco Python & HTML Essentials</p>
+        </div>
+
+    </div>
+
+    <script>
+        function show(id) {
+            var x = document.getElementById(id);
+            if (x.style.display === "none") {
+                x.style.display = "block";
+            } else {
+                x.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+</html>
